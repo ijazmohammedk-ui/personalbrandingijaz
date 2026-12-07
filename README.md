@@ -29,7 +29,8 @@ add it under Settings → Pages → Custom domain, then follow GitHub's DNS inst
 ## Adding a new digest issue each Friday
 
 1. Put the PDF in `digest/pdf/` as `SecurityWeekInReview_IssueNN_YYYY-MM-DD.pdf`.
-2. Copy `digest/issue-01.html` to `digest/issue-NN.html` and replace the content.
+2. Copy `digest/issue-01.html` to `digest/issue-NN.html` and replace the content. Keep the AskDiana
+   chatbot `<script>` just before `</body>` so the "Ask Ijaz" chat button appears on every page.
 3. In `digest/index.html`, between `ISSUES:START` and `ISSUES:END`, replace the feature card with the new
    issue and add a row at the top of the list.
 4. In `index.html`, update the "Latest issue" card in the `#digest` section.
